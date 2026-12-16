@@ -1,8 +1,8 @@
-# cyber-security-daily
+# Cyber Security Daily
 
-One short, practical cybersecurity note a day.
+A daily cyber digest for cyber enthusiasts. One short, practical note a day, written in plain words.
 
-Each note is small enough to read in two minutes and says one thing clearly.
+Each note is small enough to read in two minutes and says one thing clearly. Same topic goes out as a mindmap and an animated reel.
 
 ## Notes
 

@@ -22,4 +22,6 @@ If someone edits row 5, the hash stored in row 6 no longer matches row 5. When y
 
 A hash chain alone cannot stop someone who deletes the tail of the log. Store the latest hash somewhere separate. Print it in a report, sign it, or write it to a second system. If the tail is tampered with, the stored hash will not match.
 
-This is why evidence tools keep a hash chain plus an outside anchor. The chain shows where the change is. The anchor shows that the log once ended at a known state.
+## The takeaway
+
+Look for the chain, and the anchor outside it. The chain shows where the change is. The anchor shows where the log once ended.
