@@ -8,3 +8,4 @@ Each note is small enough to read in two minutes and says one thing clearly. Sam
 
 - [2026-12-16 — Hash chains make tampering visible](posts/2026-12-16-hash-chain.md)
 - [2026-12-17 — NemesIIS: one HTTP request can take over an IIS server](posts/2026-12-17-nemesiis.md)
+- [2026-12-18 — Next.js middleware bypass: one HTTP header can skip the login check](posts/2026-12-18-nextjs-middleware.md)
