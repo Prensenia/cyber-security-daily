@@ -1,13 +1,1 @@
-# Cyber Security Daily
-
-A daily cyber digest for cyber enthusiasts. One short, practical note a day, written in plain words.
-
-Each note is small enough to read in two minutes and says one thing clearly. Same topic goes out as a mindmap and an animated reel.
-
-## Notes
-
-- [2026-12-16 — Hash chains make tampering visible](posts/2026-12-16-hash-chain.md)
-- [2026-12-17 — NemesIIS: one HTTP request can take over an IIS server](posts/2026-12-17-nemesiis.md)
-- [2026-12-18 — Next.js middleware bypass: one HTTP header can skip the login check](posts/2026-12-18-nextjs-middleware.md)
-- [2026-12-19 — Evil Twin Wi-Fi: the free hotspot that copies a real one](posts/2026-12-19-evil-twin-wifi.md)
-- [2026-12-20 — Bank of Maharashtra: ₹92.54 crore left while the OTP system was broken](posts/2026-12-20-bank-of-maharashtra-otp.md)
+will read from file
