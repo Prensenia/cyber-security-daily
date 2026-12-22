@@ -12,3 +12,4 @@ Each note is small enough to read in two minutes and says one thing clearly. Sam
 - [2026-12-19 — Evil Twin Wi-Fi: the free hotspot that copies a real one](posts/2026-12-19-evil-twin-wifi.md)
 - [2026-12-20 — Bank of Maharashtra: ₹92.54 crore left while the OTP system was broken](posts/2026-12-20-bank-of-maharashtra-otp.md)
 - [2026-12-21 — One APK file, and the bank account is empty](posts/2026-12-21-apk-scam.md)
+- [2026-12-22 — The password inside the product](posts/2026-12-22-micollab-hardcoded-creds.md)
