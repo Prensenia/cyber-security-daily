@@ -14,3 +14,4 @@ Each note is small enough to read in two minutes and says one thing clearly. Sam
 - [2026-12-21 — One APK file, and the bank account is empty](posts/2026-12-21-apk-scam.md)
 - [2026-12-22 — The password inside the product](posts/2026-12-22-micollab-hardcoded-creds.md)
 - [2026-12-23 — Your iPhone backup is code: a crafted database can run code on your phone](posts/2026-12-23-ios-backup-zero-day.md)
+- [2026-12-24 — Mule accounts: how ₹51 crore turned into cash through 62,000 accounts](posts/2026-12-24-mule-accounts.md)
