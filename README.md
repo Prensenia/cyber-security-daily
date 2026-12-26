@@ -16,3 +16,4 @@ Each note is small enough to read in two minutes and says one thing clearly. Sam
 - [2026-12-23 — Your iPhone backup is code: a crafted database can run code on your phone](posts/2026-12-23-ios-backup-zero-day.md)
 - [2026-12-24 — Mule accounts: how ₹51 crore turned into cash through 62,000 accounts](posts/2026-12-24-mule-accounts.md)
 - [2026-12-25 — The number that lied: a SIM box put 1,030 cards behind the calls](posts/2026-12-25-sim-box-digital-arrest.md)
+- [2026-12-26 — Rajasthan switched off 121 government websites on a ransomware warning](posts/2026-12-26-rajasthan-govt-websites.md)
